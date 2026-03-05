@@ -1,0 +1,39 @@
+
+.box{
+    display: inline-block;
+    background-color: aquamarine;
+    width: 300px;
+    min-height: 300px;
+    /* border-color: black;
+    border-width: 5px;
+    border-style: solid;
+    border-top-color: blue; */
+    border: 3px  solid black;
+    padding: 20px;
+    margin: 20px;
+}
+
+*{
+    box-sizing: border-box;
+}   
+.box
+{
+left: 50px;
+}
+
+h1{
+    text-align: center;
+    text-transform: capitalize;
+    text-decoration: overline;
+}
+
+.cat{
+    margin: 100px;
+    margin-top: 150;
+}
+
+.cover{
+    display: block;
+    width: 400px;
+    margin: 0 auto;
+}
